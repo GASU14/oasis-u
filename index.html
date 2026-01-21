@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oasis Launcher</title>
+    <style>
+      /* 1. Basic Reset to ensure full screen usage */
+      html, body {
+          margin: 0;
+          padding: 0;
+          width: 100%;
+          height: 100%;
+          background-color: black;
+          overflow: hidden; /* Prevents scrollbars */
+      }
+
+      /* 2. Container is now set to fixed full screen */
+      #game-container {
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          z-index: 1;
+      }
+
+      /* 3. The Iframe stretches to match the container */
+      iframe {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          border: none;
+          display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="game-container">
+        <iframe 
+            id="game-player" 
+            src=" https://ab544126.oasis-u.pages.dev" 
+            allowtransparency="true"
+            webkitallowfullscreen="true" 
+            mozallowfullscreen="true" 
+            allowfullscreen="true" 
+            allow="autoplay; payment; fullscreen; microphone; focus-without-user-activation; camera; clipboard-read; clipboard-write;">
+        </iframe>
+    </div>
+  </body>
+</html>
